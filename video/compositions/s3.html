@@ -1,0 +1,37 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0d1626;font-family:Montserrat,sans-serif}
+#root .shot{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#root .shot img,#root .shot video{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#root .scrim-t{position:absolute;left:0;top:0;width:1080px;height:820px;background:linear-gradient(180deg,rgba(9,16,30,.82) 0%,rgba(9,16,30,.55) 45%,rgba(9,16,30,0) 100%);z-index:5}
+#root .scrim-b{position:absolute;left:0;bottom:0;width:1080px;height:900px;background:linear-gradient(0deg,rgba(9,16,30,.85) 0%,rgba(9,16,30,.5) 55%,rgba(9,16,30,0) 100%);z-index:5}
+#root .ttl{position:absolute;left:0;top:250px;width:1080px;text-align:center;z-index:10}
+#root .ttl .ln{display:block;font-weight:900;text-transform:uppercase;line-height:1.02;letter-spacing:-.01em;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+#root .ttl .g{color:#e2bf72}
+#root .ttl .bar{display:block;width:150px;height:12px;margin:26px auto 0;border-radius:3px;background:#c49a45}
+</style>
+  <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+    <div id="s3-a" class="clip shot" data-start="0" data-duration="1.8" data-track-index="0" style="z-index:1"><img id="s3-a-img" src="assets/obra-10.jpg" alt=""></div>
+    <div id="s3-b" class="clip shot" data-start="1.8" data-duration="1.8" data-track-index="0" style="z-index:1"><img id="s3-b-img" src="assets/obra-09.jpg" alt=""></div>
+    <div id="s3-c" class="clip shot" data-start="3.6" data-duration="1.7" data-track-index="0" style="z-index:1"><img id="s3-c-img" src="assets/obra-02.jpg" alt=""></div>
+    <video id="s3-d" class="clip shot" src="assets/turf-walk.mp4" data-start="5.3" data-duration="1.7" data-media-start="4.6" data-track-index="0" muted playsinline style="z-index:1;object-fit:cover"></video>
+    <div class="scrim-t"></div>
+    <div class="scrim-b"></div>
+    <div id="s3-ttl" class="clip ttl" data-start="0" data-duration="7" data-track-index="1" style="top:380px"><span id="s3-l0" class="ln " style="font-size:70px">Quality work.</span><span id="s3-l1" class="ln g" style="font-size:87px">Affordable</span><span id="s3-l2" class="ln g" style="font-size:87px">prices.</span><span id="s3-bar" class="bar"></span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s3-a-img",{scale:1.2,x:-40},{scale:1.08,x:40,duration:1.8,ease:"none"},0);
+tl.fromTo("#s3-a-img",{opacity:.35},{opacity:1,duration:.22,ease:"power2.out"},0);
+tl.fromTo("#s3-b-img",{scale:1.0,x:0},{scale:1.12,x:0,duration:1.8,ease:"none"},1.8);
+tl.fromTo("#s3-b-img",{opacity:.35},{opacity:1,duration:.22,ease:"power2.out"},1.8);
+tl.fromTo("#s3-c-img",{scale:1.12,x:30},{scale:1.02,x:-30,duration:1.7,ease:"none"},3.6);
+tl.fromTo("#s3-c-img",{opacity:.35},{opacity:1,duration:.22,ease:"power2.out"},3.6);
+tl.fromTo("#s3-l0",{y:70,opacity:0,clipPath:"inset(0 0 100% 0)"},{y:0,opacity:1,clipPath:"inset(0 0 0% 0)",duration:.5,ease:"power4.out"},0.15);
+tl.fromTo("#s3-l1",{y:70,opacity:0,clipPath:"inset(0 0 100% 0)"},{y:0,opacity:1,clipPath:"inset(0 0 0% 0)",duration:.5,ease:"power4.out"},0.44999999999999996);
+tl.fromTo("#s3-l2",{y:70,opacity:0,clipPath:"inset(0 0 100% 0)"},{y:0,opacity:1,clipPath:"inset(0 0 0% 0)",duration:.5,ease:"power4.out"},0.75);
+tl.fromTo("#s3-bar",{scaleX:0},{scaleX:1,duration:.45,ease:"power3.out"},0.9);
+    tl.set({}, {}, 7);
+    window.__timelines["s3"] = tl;
+  </script>
+</template>

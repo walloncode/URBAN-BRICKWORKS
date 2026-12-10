@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "style": "confident, warm, energetic American commercial announcer",
+  "lines": [
+    {"id": "l1", "text": "Looking to upgrade your outdoor space without overspending?"},
+    {"id": "l2", "text": "We offer professional paver, artificial turf, and tile installation at affordable prices."},
+    {"id": "l3", "text": "Get the look you want with quality workmanship at a price that makes sense."},
+    {"id": "l4", "text": "Transform your property without breaking the bank."},
+    {"id": "l5", "text": "Contact us today and get your free estimate!"}
+  ],
+  "bgm": {"mode": "retrieve", "query": "upbeat energetic home improvement commercial background 60 seconds"}
+}

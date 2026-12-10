@@ -1,0 +1,19 @@
+# Fotos e vídeos brutos do cliente
+fotos/
+_fotos_brutas/
+*.MP4
+# Vídeo renderizado (grande) — gerar com npm run render em video/
+urban-brickworks-ad.mp4
+# Caches e artefatos do HyperFrames
+video/.hyperframes/
+video/.media/
+video/.thumbnails/
+video/.transcode-cache/
+video/.waveform-cache/
+node_modules/
+# Áudio gerado / música licenciada do catálogo HeyGen
+video/assets/bgm/
+video/assets/music.mp3
+video/assets/voice/
+video/assets/voice.wav
+!video/assets/turf-walk.mp4
