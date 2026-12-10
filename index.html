@@ -664,7 +664,7 @@ const gal=[
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L='en';
-try{L=localStorage.getItem('ub-lang')||(navigator.language||'').toLowerCase().startsWith('pt')&&'pt'||'en'}catch(e){}
+try{L=localStorage.getItem('ub-lang2')==='pt'?'pt':'en'}catch(e){}
 const usd=v=>'$'+Math.round(v).toLocaleString('en-US');
 
 const render=()=>{
@@ -688,7 +688,7 @@ const setLang=l=>{
   document.querySelectorAll('.sell,.sell-wa').forEach(a=>a.href='https://wa.me/14076766267?text='+encodeURIComponent(l==='pt'?'Olá, Urban Brickworks! Quero falar com um vendedor sobre um projeto.':'Hi Urban Brickworks! I would like to talk to a sales rep about a project.'));
   $('lang').textContent=l==='pt'?'EN':'PT';
   $('lang').setAttribute('aria-label',l==='pt'?'Switch to English':'Mudar para português');
-  try{localStorage.setItem('ub-lang',l)}catch(e){}
+  try{localStorage.setItem('ub-lang2',l)}catch(e){}
   render();reveal();calc();if($('cout').classList.contains('on'))compose();
 };
 $('lang').addEventListener('click',()=>setLang(L==='pt'?'en':'pt'));
